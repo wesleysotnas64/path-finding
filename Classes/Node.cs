@@ -16,6 +16,17 @@ public class Node
     public bool IsPath { get; set; } = false;
     public bool IsCurrent { get; set; } = false;
 
+    //A*
+    // Custo do início até este nó (G)
+    public float GCost { get; set; }
+    
+    // Estimativa de custo deste nó até o final (H - Heurística)
+    public float HCost { get; set; }
+
+    // Custo Total (F = G + H)
+    // Usamos uma propriedade calculada (Expression-bodied member)
+    public float FCost => GCost + HCost;
+
     private static readonly Random _random = new Random();
 
     public Node(Vector2 position, Vector2 size, Color color, bool isInitial, bool isFinal)
@@ -78,7 +89,7 @@ public class Node
 
     private void VerifyIsObstacle()
     {
-        float threshold = 0.1f;
+        float threshold = 0.25f;
         float randomValue = (float)_random.NextDouble();
         if (randomValue < threshold)
         {

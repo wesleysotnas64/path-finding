@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("path-finding-bfs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56fc5fdf65401e8601c42e1ce990acc76abababc")]
 [assembly: System.Reflection.AssemblyProductAttribute("path-finding-bfs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("path-finding-bfs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

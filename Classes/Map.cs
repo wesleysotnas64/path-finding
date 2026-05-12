@@ -73,4 +73,19 @@ public class Map
             }
         }
     }
+
+    public void ResetCosts()
+    {
+        for (int x = 0; x < Columns; x++)
+        {
+            for (int y = 0; y < Rows; y++)
+            {
+                Grid[x, y].GCost = 0;
+                Grid[x, y].HCost = 0;
+                Grid[x, y].IsVisited = false;
+                Grid[x, y].IsCurrent = false;
+                Grid[x, y].IsPath = false;
+            }
+        }
+    }
 }
