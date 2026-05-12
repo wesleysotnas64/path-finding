@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "8qWz9QvqmcY=",
+  "success": true,
+  "projectFilePath": "/home/ppgcclab/Documentos/wesley-santos/csharp/path-finding/path-finding-bfs.csproj",
+  "expectedPackageFiles": [
+    "/home/ppgcclab/.nuget/packages/raylib-cs/7.0.2/raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
